@@ -1,0 +1,82 @@
+body, h1, h2, h3, h4, h5, h6 {
+  font-family: "Montserrat", sans-serif;
+}
+
+.navbar a {
+  padding: 16px 30px;
+  font-size: 18px;
+}
+
+
+.hero {
+  background: #f44336;  
+  color: white;
+  padding: 120px 20px;
+  text-align: center;
+} 
+
+.hero h1 {
+  font-size: 72px;
+  font-weight: 600;
+}
+
+.hero p {
+  font-size: 24px;
+  margin-top: 20px;
+}
+
+  .hero .w3-button {
+  margin-top: 40px;
+} 
+
+
+.section {
+  padding: 80px 100px;
+}
+
+.section h2 {
+  font-size: 48px;
+  margin-bottom: 30px;
+}
+
+
+.big-icon {
+  font-size: 180px;
+  color: #f44336; 
+}
+
+
+.light-section {
+  background: #f1f1f1;
+}
+
+
+.center {
+  text-align: center;
+}
+
+
+.quote {
+  background: #616161;
+  color: white;
+  padding: 60px 20px;
+  font-size: 28px;
+  text-align: center;
+}
+
+
+.footer {
+  text-align: center;
+  padding: 40px;
+}
+
+.footer i {
+  font-size: 32px;
+  margin: 0 8px;
+  color: #555;
+}
+
+.powered {
+  margin-top: 40px;
+  color: #777;
+}
